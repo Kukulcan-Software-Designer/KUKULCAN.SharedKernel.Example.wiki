@@ -1,4 +1,6 @@
 # KUKULCAN.SharedKernel.Example Wiki
+**Language:** [Spanish](Inicio)
+
 
 Welcome to the project wiki for **KUKULCAN.SharedKernel.Example**, the reference application intended to demonstrate how the KUKULCAN shared-library ecosystem can be integrated into a business-oriented web application.
 

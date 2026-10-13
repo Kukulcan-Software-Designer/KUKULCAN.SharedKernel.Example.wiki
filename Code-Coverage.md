@@ -1,4 +1,6 @@
 # Code Coverage
+**Language:** [Spanish](Cobertura-de-Codigo)
+
 
 ## Current measured percentage
 

@@ -1,4 +1,6 @@
 # CI and Quality Gates
+**Language:** [Spanish](CI-y-Criterios-de-Calidad)
+
 
 ## Observed workflows on `Develop`
 

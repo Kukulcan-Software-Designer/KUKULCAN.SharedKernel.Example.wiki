@@ -1,4 +1,6 @@
 # Testing Strategy
+**Language:** [Spanish](Estrategia-de-Pruebas)
+
 
 ## Current status
 

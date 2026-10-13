@@ -1,4 +1,6 @@
 # Technology Stack
+**Language:** [Spanish](Tecnologias)
+
 
 ## Technologies already visible in the repository
 

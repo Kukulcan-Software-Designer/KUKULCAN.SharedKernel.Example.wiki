@@ -1,4 +1,6 @@
 # Roadmap and Milestones
+**Language:** [Spanish](Hoja-de-Ruta-y-Hitos)
+
 
 This roadmap reflects the six project Milestones agreed for the 22-Issue backlog. The dates are planning targets, not guarantees. Milestones and Issue associations are maintained in GitHub; update this page if their dates or scope change.
 

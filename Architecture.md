@@ -1,4 +1,6 @@
 # Architecture
+**Language:** [Spanish](Arquitectura)
+
 
 ## Architectural objective
 

@@ -1,4 +1,6 @@
 # Troubleshooting
+**Language:** [Spanish](Resolucion-de-Problemas)
+
 
 ## `dotnet restore` succeeds but says no project was found
 
